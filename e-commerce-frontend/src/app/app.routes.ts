@@ -15,6 +15,7 @@ import { WishlistComponent } from './wishlist/wishlist.component';
 import { PaymentComponent } from './payment/payment.component';
 import { OrderPlaceSuccessComponent } from './orders/order-place-success/order-place-success.component';
 
+
 export const  routes: Routes = [
     { path: '', redirectTo: 'login', pathMatch: 'full' },
     { path: 'login', component: LoginComponent },
@@ -29,5 +30,16 @@ export const  routes: Routes = [
     { path: 'products/manage', component: ProductManageComponent, canActivate: [AuthGuard]},
     { path: 'wishlist', component: WishlistComponent},
     { path: 'payment', component: PaymentComponent },
-    { path: 'order-place-success', component: OrderPlaceSuccessComponent } 
+    { path: 'order-place-success', component: OrderPlaceSuccessComponent } ,
+    { path: 'products/edit/:id', component: ProductCreateComponent }
+
   ];
+  
+  
+  
+  
+  
+  
+  
+  
+  

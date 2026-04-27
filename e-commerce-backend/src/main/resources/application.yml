@@ -1,8 +1,32 @@
 spring:
-  application:
-    name: e-commerce-backend
-  profiles:
-    active: dev
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecomdb
+    username: postgres
+    password: poonam@21
+    driverClassName: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  #Accessing the H2 Console (http://localhost:8080/api/h2-console)
+  h2:
+    console:
+      enabled: true
+  app:
+    jwtSecret: "SsfDgU3H9uVMv3IwDO4TI2JOcfspqciO+msnO76d5tE="
+    jwtExpirationMs: 3000000
+
+logging:
+  level:
+    root: debug
+
 server:
   servlet:
     context-path: /api
+
+product:
+  image:
+    upload:
+      path: "src/main/resources/uploads/products/images/"
